@@ -1,0 +1,71 @@
+{
+  "itens": [
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/obra-01.webp",
+      "legenda": "Wallbox Intelbras com quadro de proteção Clamper Mobi Box"
+    },
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/obra-02.webp",
+      "legenda": "Wallbox instalado na parede, com quadro de proteção"
+    },
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/obra-03.webp",
+      "legenda": "Wallbox instalado com quadro de proteção Clamper Mobi Box"
+    },
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/obra-04.webp",
+      "legenda": "Carro elétrico em recarga"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-05.mp4",
+      "capa": "/img/obras/obra-05-capa.webp",
+      "legenda": "Instalação do começo ao fim"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-06.mp4",
+      "capa": "/img/obras/obra-06-capa.webp",
+      "legenda": "Do processo ao resultado"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-07.mp4",
+      "capa": "/img/obras/obra-07-capa.webp",
+      "legenda": "Quadro de proteção e carregador instalados"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-08.mp4",
+      "capa": "/img/obras/obra-08-capa.webp",
+      "legenda": "Material novo para a instalação"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-09.mp4",
+      "capa": "/img/obras/obra-09-capa.webp",
+      "legenda": "Quadro de proteção Clamper e acessórios"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-10.mp4",
+      "capa": "/img/obras/obra-10-capa.webp",
+      "legenda": "Carro elétrico e wallbox GWM"
+    },
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/obra-11.webp",
+      "legenda": "Quadro com disjuntores e protetor contra surtos (DPS)"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/videos/obra-12.mp4",
+      "capa": "/img/obras/obra-12-capa.webp",
+      "legenda": "Instalação completa, passo a passo (vídeo acelerado)"
+    }
+  ]
+}

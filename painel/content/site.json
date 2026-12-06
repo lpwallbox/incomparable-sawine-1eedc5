@@ -1,0 +1,27 @@
+{
+  "titulo": "Energia inteligente. Instalação segura. Mais praticidade para você.",
+  "subtitulo": "Soluções em venda e instalação de carregadores para veículos elétricos, com compromisso, qualidade e atenção aos detalhes.",
+  "historia": "Desde criança, acompanhando meu pai nas obras de construção civil, comecei a desenvolver meu interesse pelo setor e a construir minha trajetória profissional. Ao longo dos anos, adquiri conhecimentos práticos, curso técnico e vivenciei diferentes etapas do ramo da construção, até direcionar meu foco para a área elétrica, na qual atuo atualmente.\n\nHoje, nosso trabalho é guiado pelo compromisso, pela qualidade e pela responsabilidade em cada serviço realizado. Buscamos oferecer soluções eficientes, prezando pela segurança, pela confiança e pela satisfação de cada cliente.",
+  "historia_destaque": "Nosso compromisso é entregar qualidade em cada projeto, construindo relações de confiança e resultados duradouros.",
+  "telefone": "(41) 99844-7841",
+  "whatsapp": "5541998447841",
+  "instagram": "https://www.instagram.com/lp_instalacaodewallbox",
+  "facebook": "",
+  "servicos": [
+    {
+      "icone": "bolt",
+      "nome": "Instalação de Wallbox",
+      "descricao": "Instalação de carregadores para veículos elétricos, considerando as características do local, as necessidades do cliente e os requisitos técnicos aplicáveis."
+    },
+    {
+      "icone": "bag",
+      "nome": "Venda de carregadores",
+      "descricao": "Apresentação de carregadores Intelbras, permitindo que o cliente conheça as opções disponíveis e consulte as características de cada modelo."
+    },
+    {
+      "icone": "check",
+      "nome": "Avaliação técnica e orçamento",
+      "descricao": "Atendimento para compreender as necessidades do cliente, avaliar as condições do local e apresentar uma proposta adequada."
+    }
+  ]
+}
