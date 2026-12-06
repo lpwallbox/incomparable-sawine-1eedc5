@@ -1,0 +1,70 @@
+backend:
+  name: git-gateway
+  branch: main
+
+locale: pt
+media_folder: "img/obras"
+public_folder: "/img/obras"
+site_url: https://lpwallbox.com.br
+display_url: https://lpwallbox.com.br
+
+collections:
+  - name: conteudo
+    label: "Conteúdo do site"
+    editor:
+      preview: false
+    files:
+      - name: carregadores
+        label: "Carregadores e preços"
+        file: "content/produtos.json"
+        fields:
+          - label: "Carregadores à venda"
+            name: produtos
+            widget: list
+            summary: "{{fields.marca}} {{fields.modelo}} — R$ {{fields.preco}}"
+            fields:
+              - { label: "Marca", name: marca, widget: string }
+              - { label: "Modelo", name: modelo, widget: string }
+              - { label: "Preço (R$, deixe vazio para não mostrar)", name: preco, widget: number, value_type: float, required: false }
+              - { label: "Descrição curta", name: descricao, widget: string }
+              - { label: "Potência máxima (kW)", name: potencia, widget: number, value_type: float }
+              - { label: "Tipo", name: tipo, widget: string, default: "AC" }
+              - { label: "Conector (pode ficar vazio)", name: conector, widget: string, required: false }
+              - { label: "Aplicação", name: aplicacao, widget: select, options: ["Residencial", "Comercial"] }
+              - { label: "Foto do modelo", name: imagem, widget: select, options: [{ label: "Home", value: home }, { label: "City", value: city }, { label: "Business", value: business }] }
+              - { label: "Características (uma por item)", name: caracteristicas, widget: list, field: { label: "Característica", name: item, widget: string } }
+
+      - name: textos
+        label: "Textos do site"
+        file: "content/site.json"
+        fields:
+          - { label: "Título principal (topo)", name: titulo, widget: string }
+          - { label: "Subtítulo (topo)", name: subtitulo, widget: text }
+          - { label: "Nossa história (separe os parágrafos com uma linha em branco)", name: historia, widget: text }
+          - { label: "Frase de destaque da história", name: historia_destaque, widget: text }
+          - { label: "Telefone que aparece no rodapé", name: telefone, widget: string }
+          - { label: "WhatsApp (só números, com 55 e DDD)", name: whatsapp, widget: string }
+          - { label: "Link do Instagram", name: instagram, widget: string, required: false }
+          - { label: "Link do Facebook", name: facebook, widget: string, required: false }
+          - label: "Nossas soluções (serviços)"
+            name: servicos
+            widget: list
+            summary: "{{fields.nome}}"
+            fields:
+              - { label: "Ícone", name: icone, widget: select, options: ["bolt", "bag", "check", "home", "shield", "plug", "clock", "award"] }
+              - { label: "Nome", name: nome, widget: string }
+              - { label: "Descrição", name: descricao, widget: text }
+
+      - name: galeria
+        label: "Fotos e vídeos de obras"
+        file: "content/galeria.json"
+        fields:
+          - label: "Itens da galeria"
+            name: itens
+            widget: list
+            summary: "{{fields.legenda}}"
+            fields:
+              - { label: "Tipo", name: tipo, widget: select, options: [{ label: "Foto", value: foto }, { label: "Vídeo", value: video }] }
+              - { label: "Arquivo (foto ou vídeo)", name: arquivo, widget: file }
+              - { label: "Imagem de capa (só para vídeo)", name: capa, widget: image, required: false }
+              - { label: "Legenda (descreva a obra, ajuda no Google)", name: legenda, widget: string }

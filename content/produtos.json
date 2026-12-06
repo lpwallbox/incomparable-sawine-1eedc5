@@ -1,0 +1,68 @@
+{
+  "produtos": [
+    {
+      "marca": "Intelbras",
+      "modelo": "Home",
+      "imagem": "home",
+      "descricao": "Eletroposto para a garagem",
+      "potencia": 7.4,
+      "tipo": "AC",
+      "conector": "",
+      "aplicacao": "Residencial",
+      "caracteristicas": [
+        "Até 7,4 kW",
+        "127 ou 220 V",
+        "IP65"
+      ],
+      "preco": 3475
+    },
+    {
+      "marca": "Intelbras",
+      "modelo": "City",
+      "imagem": "city",
+      "descricao": "Para condomínios",
+      "potencia": 11,
+      "tipo": "AC",
+      "conector": "",
+      "aplicacao": "Comercial",
+      "caracteristicas": [
+        "7,4 ou 11 kW",
+        "Wi-Fi",
+        "OCPP 1.6"
+      ],
+      "preco": 4596
+    },
+    {
+      "marca": "Intelbras",
+      "modelo": "Business 7,4 kW",
+      "imagem": "business",
+      "descricao": "Para negócios gerarem receita",
+      "potencia": 7.4,
+      "tipo": "AC",
+      "conector": "Tipo 2",
+      "aplicacao": "Comercial",
+      "caracteristicas": [
+        "7,4 kW",
+        "Wi-Fi e Ethernet",
+        "OCPP 1.6"
+      ],
+      "preco": 6793
+    },
+    {
+      "marca": "Intelbras",
+      "modelo": "Business 22 kW",
+      "imagem": "business",
+      "descricao": "Para negócios gerarem receita",
+      "potencia": 22,
+      "tipo": "AC",
+      "conector": "Tipo 2",
+      "aplicacao": "Comercial",
+      "caracteristicas": [
+        "22 kW",
+        "Wi-Fi e Ethernet",
+        "OCPP 1.6"
+      ],
+      "preco": 7899
+    }
+  ]
+}
