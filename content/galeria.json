@@ -17,6 +17,16 @@
     },
     {
       "tipo": "foto",
+      "arquivo": "/img/obras/instalação-byd-preta-novo.jpeg",
+      "legenda": "Instalação carregador BYD"
+    },
+    {
+      "tipo": "foto",
+      "arquivo": "/img/obras/byd-fzd-rio-grande.jpeg",
+      "legenda": "Carregador BYD"
+    },
+    {
+      "tipo": "foto",
       "arquivo": "/img/obras/obra-04.webp",
       "legenda": "Carro elétrico em recarga"
     },
@@ -66,6 +76,11 @@
       "arquivo": "/videos/obra-12.mp4",
       "capa": "/img/obras/obra-12-capa.webp",
       "legenda": "Instalação completa, passo a passo (vídeo acelerado)"
+    },
+    {
+      "tipo": "video",
+      "arquivo": "/img/obras/tubo-instalação.mp4",
+      "legenda": "Instalação em garagem"
     }
   ]
 }
